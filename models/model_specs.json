@@ -1,0 +1,56 @@
+{
+  "linear": {
+    "type": "regression",
+    "framework": "scikit-learn",
+    "model_class": "LinearRegression",
+    "input_spec": {
+      "type": "array",
+      "shape": [
+        null,
+        3
+      ],
+      "dtype": "float32",
+      "description": "3개의 연속형 입력 특성"
+    },
+    "output_spec": {
+      "type": "float",
+      "description": "연속형 예측값"
+    }
+  },
+  "random_forest": {
+    "type": "regression",
+    "framework": "scikit-learn",
+    "model_class": "RandomForestRegressor",
+    "input_spec": {
+      "type": "array",
+      "shape": [
+        null,
+        3
+      ],
+      "dtype": "float32",
+      "description": "3개의 연속형 입력 특성"
+    },
+    "output_spec": {
+      "type": "float",
+      "description": "연속형 예측값"
+    }
+  },
+  "one_class_svm": {
+    "model_class": "OneClassSVM",
+    "framework": "scikit-learn",
+    "type": "unknown",
+    "input_spec": {
+      "type": "array",
+      "dtype": "float32",
+      "description": "Input features for the model",
+      "shape": [
+        null,
+        64
+      ]
+    },
+    "output_spec": {
+      "type": "float",
+      "description": "Predicted unknown output from the model"
+    }
+  }
+}
